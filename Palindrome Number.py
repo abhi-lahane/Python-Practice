@@ -13,3 +13,6 @@ if original == reverse:
 else:
     print("Not a Palindrome Number")
     
+    
+#Enter a number: 565
+#Palindrome Number
