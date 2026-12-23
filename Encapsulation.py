@@ -26,3 +26,8 @@ s1.set_marks(90)
 print("Updated Marks:", s1.get_marks())
 
 s1.set_marks(150)
+
+#O/P:
+#Current Marks: 78
+#Updated Marks: 90
+#Invalid Marks
