@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Practice 🐍
 
 Welcome to my Python Practice Repository!
@@ -39,3 +40,6 @@ This repository is continuously updated with new Python programs and exercises a
 ## 👨‍💻 Author
 
 Abhishek Lahane
+=======
+# Python-Practice
+>>>>>>> e9788e28725dc52ae38613d92f2f4105a6066400
